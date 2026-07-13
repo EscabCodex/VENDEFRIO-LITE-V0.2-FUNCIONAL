@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>VendeFrío</title>
+
+<link rel="stylesheet" href="styles.css">
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">
+
+🟢
+
+</div>
+
+<div>
+
+<h1>VendeFrío</h1>
+
+<p>Sistema Inteligente para Vendedores</p>
+
+</div>
+
+</header>
+
+<main class="container">
+
+<section class="card">
+
+<label>🏪 Comercio</label>
+
+<input
+id="cliente"
+list="listaComercios"
+placeholder="Elegí o escribí un comercio">
+
+<datalist id="listaComercios">
+
+</datalist>
+
+<label>📝 Observaciones</label>
+
+<textarea
+id="obs"
+placeholder="Falta pizza, heladera apagada, etc..."></textarea>
+
+</section>
+
+<div id="productos">
+
+<!-- El JavaScript crea todo automáticamente -->
+
+</div>
+
+</main>
+
+<footer>
+
+<button id="reset">
+    🔄 NUEVO COMERCIO
+</button>
+
+<button id="generar">
+    📤 GENERAR PEDIDO
+</button>
+
+</footer>
+
+</button>
+
+</footer>
+
+<script src="productos.js"></script>
+<script src="comercios.js"></script>
+<script src="script.js"></script>
+
+</body>
+
+</html>
